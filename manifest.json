@@ -1,0 +1,25 @@
+{
+  "name": "Boxerská trenérská bible",
+  "short_name": "Boxerská bible",
+  "description": "Tréninkové plány, cvičení, časovače a Gym Mode pro box.",
+  "start_url": "/Boxing-bible/",
+  "scope": "/Boxing-bible/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0b0b0e",
+  "theme_color": "#0b0b0e",
+  "icons": [
+    {
+      "src": "/Boxing-bible/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/Boxing-bible/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
